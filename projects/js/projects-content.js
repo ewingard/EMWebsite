@@ -45,6 +45,38 @@ const projects = [
     {
         id: "",
 
+        title: "Digital Humanities Research Project",
+
+        shelf: 1,
+
+        color: "#3b3838", 
+
+        accent: "#d6ad57",
+
+        width: 30,
+
+        height: 295,
+
+        decoration: "lines",
+
+        rotation: "",
+
+        pages: [
+            {
+                number: 1,
+
+                label: "Background",
+
+                title: "",
+
+                content: `<p></p>`
+            
+        } ]
+    }, 
+
+    {
+        id: "",
+
         title: "Interpretive Exhibits",
 
         shelf: 1,
