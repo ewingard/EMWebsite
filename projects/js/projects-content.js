@@ -9,47 +9,14 @@
 ===================================================== */
 
 const projects = [
-    // {
-    //     id: "",
-
-    //     title: "",
-
-    //     shelf: 1,
-
-    //     color: "#747373",
-
-    //     accent: "#d6ad57",
-
-    //     width: "",
-
-    //     height: "",
-
-    //     decoration: "",
-
-    //     rotation: "0deg",
-
-    //     pags: [
-    //         {
-    //             number: 1,
-
-    //             label: "",
-
-    //             title: "",
-
-    //             content: `<p>
-    //             </p>`
-    //         }
-    //     ]
-    // },
-
     {
-        id: "",
+        id: "hms",
 
         title: "Digital Humanities Research Project",
 
         shelf: 1,
 
-        color: "#3b3838", 
+        color: "#747373", 
 
         accent: "#d6ad57",
 
@@ -67,11 +34,84 @@ const projects = [
 
                 label: "Background",
 
-                title: "",
+                title: "Humor Me, Stranger",
 
-                content: `<p></p>`
-            
-        } ]
+                content: `<p>
+                The 'Humor Me, Stranger' digital humanities project is a research project that aims
+                to answer historical questions using a combined effort of computational methods, historical datasets, and archival materials to reconstruct, analyze,
+                and communicate the historical geographies of medical knowledge networks in the 18th and 19th century Lowcountry.
+                </p>`
+            },
+
+            {
+                number: 2,
+
+                label: "Background",
+
+                content: `<p>
+                My goal for this project is to be a multi-year effort that should culminate in offshoot mini-projects which serve to grow my skills
+                in the digital humanities, including:
+                <ul>
+                    <li>TEI-encoding</li>
+                    <li>Linked data and semantic web (OWL)</li>
+                    <li>Historical GIS, using R and QGIS</li>
+                    <li>Reproducible, open research following FAIR principles</li>
+                    <li>Qualitative analyses and coding</li>
+                    <li>Computational methods in history</li>
+                </p>`
+            },
+
+            {
+                number: 3,
+
+                label: "Research Questions",
+
+                title: "Guiding Research Questions",
+
+                content: `<p>
+                In this project, I have multiple lines of inquiry that are guiding my research:
+                <ul>
+                    <li>In what way is authority established during medical knowledge production in 18th/19th c. Charleston?</li>
+                    <li>How might we recover the medical knowledge contributions of enslaved people, indigenous people, and other silenced groups?</li>
+                    <ul>  
+                        <li>What influences in medical knowledge can be reconstructed using a medical pluralist focus, if any?</li>
+                    </ul>
+                    <li>What can networks of medical knowledge tell us about social, economic, and geographic conditions?</li>
+                    <ul>
+                        <li>How might geographies and socioeconomic factors impact the institution of medicine? How would mortality, exposure, or access to care be impacted?</li>
+                </p>`
+            },
+
+            {
+                number: 4,
+
+                label: "Methods",
+
+                title: "Research Methodology",
+
+                content: `<p>
+                For this project, I am using multiple methods to analyze and reconstruct medical knowledge networks:
+                <ul>
+                    <li>Archival research</li>
+                    <li>Historical databases: creating a custom controlled vocabulary database via <a href="chsmed.wikibase.cloud/wiki/" target="_blank">Wikibase</a></li>
+                </p>`
+            },
+
+            {
+                number: 5,
+
+                label: "Database",
+
+                title: "Wikibase Ontology",
+
+                content: `<p>
+                I created a custom ontology for my Wikibase to link data between people, organizations, diseases, medical theories, treatments, and geographic locations.
+                You can <a href="/assets/media/hms/WikibasePropertyRegister.csv">download a CSV of my Property Register</a> and a <a href="/assets/media/hms/WikibaseClassRegister.csv">CSV of my Class Register</a>
+                to reuse the ontology and view opportunities to use the linked data.
+                </p>`
+            }
+
+        ]
     }, 
 
     {
