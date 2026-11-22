@@ -20,9 +20,9 @@ const projects = [
 
         accent: "#d6ad57",
 
-        width: 30,
+        width: 53,
 
-        height: 295,
+        height: 275,
 
         decoration: "lines",
 
@@ -77,8 +77,6 @@ const projects = [
                         <li>What influences in medical knowledge can be reconstructed using a medical pluralist focus, if any?</li>
                     </ul>
                     <li>What can networks of medical knowledge tell us about social, economic, and geographic conditions?</li>
-                    <ul>
-                        <li>How might geographies and socioeconomic factors impact the institution of medicine? How would mortality, exposure, or access to care be impacted?</li>
                 </p>`
             },
 
@@ -106,8 +104,10 @@ const projects = [
 
                 content: `<p>
                 I created a custom ontology for my Wikibase to link data between people, organizations, diseases, medical theories, treatments, and geographic locations.
-                You can <a href="/assets/media/hms/WikibasePropertyRegister.csv">download a CSV of my Property Register</a> and a <a href="/assets/media/hms/WikibaseClassRegister.csv">CSV of my Class Register</a>
-                to reuse the ontology and view opportunities to use the linked data.
+                You can download a CSV of my Property Register and Class Register below to reuse the ontology and view opportunities to use the linked data.
+                <ul>
+                    <li><a href="/assets/media/hms/WikibasePropertyRegister.csv">Property Register CSV <i class="fa-solid fa-file-csv"></i></a></li>
+                    <li><a href="/assets/media/hms/WikibaseClassRegister.csv">Class Register CSV <i class="fa-solid fa-file-csv"></i></a></li></ul>
                 </p>`
             }
 
@@ -182,42 +182,39 @@ const projects = [
 
     },
 
-    {
-        id: "masters",
+    // {
+    //     id: "masters",
 
-        title: "Master's Thesis",
+    //     title: "Master's Thesis",
         
-        shelf: 1,
+    //     shelf: 1,
 
-        color: "black",
+    //     color: "black",
 
-        accent: "#d6ad57",
+    //     accent: "#d6ad57",
 
-        width: 53,
+    //     width: 53,
 
-        height: 275,
+    //     height: 275,
 
-        rotation: "1deg",
+    //     rotation: "1deg",
 
-        decoration: "panel",
+    //     decoration: "panel",
 
-        pages: [
-            {
-                number: 1,
+    //     pages: [
+    //         {
+    //             number: 1,
 
-                label: "Background",
+    //             label: "Background",
 
-                title: "Topic",
+    //             title: "Topic",
 
-                content: `<p>
-                <strong>THIS PROJECT IS CURRENTLY UNDERWAY</strong><br>
-                My thesis topic for the Master's in History program will be titled "Bad Brains: An Investigation of Phrenology 
-                and Physiognomy within Enslaved Populations in the Antebellum South." I hope to investigate resilience in Black 
-                populations and the medical and sociocultural history of phrenology and physiognomy.
-                </p>`
-            }
-        ]
-    },
+    //             content: `<p>
+    //             <strong>THIS PROJECT IS CURRENTLY UNDERWAY</strong><br>
+    //             </p>`
+    //         }
+    //     ]
+    // },
 
     {
     id: "archives",
@@ -4000,16 +3997,16 @@ async function createSnacDistributionChart(canvas) {
 
 
         "Corporate":
-            "#b16107",
-
-        "Families":
             "#b88e1b",
 
         "Resources":
-           "#196616",
+            "#196616",
+
+        "Families":
+           "#115979",
 
         "Merges":
-            "#115979",
+            "#581179",
 
     };
 
@@ -4025,27 +4022,27 @@ async function createSnacDistributionChart(canvas) {
 
         data: {
 
-            labels: ["Personal", "Corporate", "Families", "Resources", "Merges"],
+            labels: ["Personal", "Corporate", "Resources", "Families", "Merges"],
 
             datasets: [
 
                 {
                     data:
-                       [21, 21, 0, 10, 0],
+                       [25, 25, 10, 0, 7],
 
                     backgroundColor: [
                         colors["Personal"],
                         colors["Corporate"],
-                        colors["Families"],
                         colors["Resources"],
+                        colors["Families"],
                         colors["Merges"],
                     ],
 
                     borderColor: [
                         "#792106",   // Personal
                         "#703e04", // Corporate
-                        "#7e5e05", // Families
-                        "#083f06", // Resources
+                        "#7e5e05", // Resources
+                        "#083f06", // Families
                         "#053246", // Merges
                         ],
 
@@ -4164,11 +4161,11 @@ async function createSnacEditsChart(canvas) {
     // ------------------------------------------
 
     const values = {
-        personal: 21,
-        corporate: 21,
+        personal: 25,
+        corporate: 25,
         resources: 10,
         families: 0,
-        merges: 0
+        merges: 7
     };
 
     const total =
