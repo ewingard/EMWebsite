@@ -91,7 +91,7 @@ const projects = [
                 For this project, I am using multiple methods to analyze and reconstruct medical knowledge networks:
                 <ul>
                     <li>Archival research</li>
-                    <li>Historical databases: creating a custom controlled vocabulary database via <a href="chsmed.wikibase.cloud/wiki/" target="_blank">Wikibase</a></li>
+                    <li>Historical databases: creating a custom controlled vocabulary database via <a href="https://chsmed.wikibase.cloud/wiki/" target="_blank">Wikibase</a></li>
                 </p>`
             },
 
@@ -163,7 +163,9 @@ const projects = [
                 title: "Physical Exhibit",
 
                 content: `<p>
-                    
+                    Using synthesized material used in the digital exhibits written by the group, I created a physical panel discussing burial societies in Charleston, South Carolina. 
+                    At this time, a reception is anticipated during the Spring 2027 semester, when the exhibits are mounted at the Avery Research Center for African American History.
+                    A pdf version of my work submitted for <a href="/assets/media/experience/BurialSocieties-GraveMatters.pdf" target="blank">the physical panel is available for viewing/download here. <i class="fa-solid fa-file-image"></i></a>
                 </p>`
             },
 
@@ -175,7 +177,9 @@ const projects = [
                 title: "Digital Exhibit",
 
                 content: `<p>
-
+                    The digital exhibit will be located on the <a href="https://discovering.charleston.edu/" target="_blank">Documenting our Past digital history platform</a>, affiliated with the College of Charleston.
+                    In the Spring 2027 semester, the digital exhibits will be available in the "Avery and its Legacies" 'tour,' which corresponds to the physical panels available in the Avery Research Center.
+                    My interpretive stories focused on the Brown Fellowship Society and the cemetery located at 106 Coming Street, site of the former YWCA building and the future Coming Street Commons project. 
                 </p>`
             }
         ]
@@ -216,69 +220,69 @@ const projects = [
     //     ]
     // },
 
-    {
-    id: "archives",
+    // {
+    // id: "archives",
 
-        title: "Archival Deterioration",
+    //     title: "Archival Deterioration",
 
-        shelf: 1,
+    //     shelf: 1,
 
-        color: "#502a0c",
+    //     color: "#502a0c",
 
-        accent: "#d6ad57",
+    //     accent: "#d6ad57",
 
-        width: 30,
+    //     width: 30,
 
-        height: 250,
+    //     height: 250,
 
-        decoration: "ornament",
+    //     decoration: "ornament",
 
-        rotation: "1.2deg",
+    //     rotation: "1.2deg",
 
-        pages: [
-            {
-                number: 1,
+    //     pages: [
+    //         {
+    //             number: 1,
 
-                label: "Preface",
+    //             label: "Preface",
 
-                title: "Archival Deterioration",
+    //             title: "Archival Deterioration",
 
-                content: `<p>
-                <strong> THIS PROJECT IS UPCOMING</strong><br>
-                <br>
-                Soon, I will be completing a project to assess degredation of our archival audiovisual (A/V) materials
-                located in <a href="https://speccoll.charleston.edu/" target="_blank">Special Collections.</a></p>
-                <p>
-                    I will be using a rubric co-created by the College of Charleston's Manager of Archival Processing and the Dean of Collections.
-                    This rubric will allow me to assess archival material degradation in Special Collections, specifically focusing on audio/visual material, using three senses:
-                    <ul>
-                        <li><strong>Sight</strong></li>
-                            <ul><li>Dry rot, discoloration, damage</li></ul>
-                        <li><strong>Smell</strong></li>
-                            <ul><li>Vinegarizing, moldy/chemical smells</li></ul>
-                        <li><strong>Touch</strong></li>
-                            <ul><li>Brittle or damp texture</li></ul>
-                </p> 
-                </p>`
-            },
+    //             content: `<p>
+    //             <strong> THIS PROJECT IS UPCOMING</strong><br>
+    //             <br>
+    //             Soon, I will be completing a project to assess degredation of our archival audiovisual (A/V) materials
+    //             located in <a href="https://speccoll.charleston.edu/" target="_blank">Special Collections.</a></p>
+    //             <p>
+    //                 I will be using a rubric co-created by the College of Charleston's Manager of Archival Processing and the Dean of Collections.
+    //                 This rubric will allow me to assess archival material degradation in Special Collections, specifically focusing on audio/visual material, using three senses:
+    //                 <ul>
+    //                     <li><strong>Sight</strong></li>
+    //                         <ul><li>Dry rot, discoloration, damage</li></ul>
+    //                     <li><strong>Smell</strong></li>
+    //                         <ul><li>Vinegarizing, moldy/chemical smells</li></ul>
+    //                     <li><strong>Touch</strong></li>
+    //                         <ul><li>Brittle or damp texture</li></ul>
+    //             </p> 
+    //             </p>`
+    //         },
 
-            {
-                number: 2,
+    //         {
+    //             number: 2,
 
-                label: "Background",
+    //             label: "Background",
 
-                title: "Archival Deterioration",
+    //             title: "Archival Deterioration",
 
-                content: `<p>
-                    Archives are meant to preserve archival material to provide access to this important, historic material for future generations.
-                    Despite archivists' best efforts material still degrades over time. Certain
-                    <a href="https://info.gaylord.com/resources/agents-of-deterioration">"agents of deterioration"</a>
-                    can impact preservation efforts and make material degrade even <i>faster</i>.</p>
-                  `
-            }
-        ]
+    //             content: `<p>
+    //                 Archives are meant to preserve archival material to provide access to this important, historic material for future generations.
+    //                 Despite archivists' best efforts material still degrades over time. Certain
+    //                 <a href="https://info.gaylord.com/resources/agents-of-deterioration">"agents of deterioration"</a>
+    //                 can impact preservation efforts and make material degrade even <i>faster</i>.</p>
+    //               `
+    //         }
+    //     ]
 
-    },
+    // },
 
     {
         id: "volunteer",
@@ -387,7 +391,7 @@ const projects = [
                 title: "By The People – Library of Congress",
 
                 content: `<p>
-                I have worked on 8 campaigns, 97 pages, and 137 total actions (saves, submits, and reviews) for the By The People transcription campaigns.<br>
+                I have worked on 8 campaigns, 101 pages, and 141 total actions (saves, submits, and reviews) for the By The People transcription campaigns.<br>
                 <br>
                 <a href="https://crowd.loc.gov/" target="_blank">By The People <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
                 <a href="/assets/media/experience/ServiceLetter_LOC_082226.pdf" target="_blank">Download my Service Letter <i class="fa-solid fa-file-lines"></i></a>
@@ -413,7 +417,7 @@ const projects = [
                 title: "OpenLibrary and the Internet Archive",
 
                 content: `<p>
-                    I have updated 12 metadata records for over 11 books and one author. I am a Librarian-In-Training to help with merging and metadata with the Library. I have also translated 35 technical words/phrases for OpenLibrary documentation.<br>
+                    I have updated 143 metadata records for over 28 books and 9 authors. I am a Librarian-In-Training to help with merging and metadata with the Library. I have also translated 35 technical words/phrases for OpenLibrary documentation.<br>
                     <br>
                     <a href="https://openlibrary.org/">Open Library <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
                     <a href="https://archive.org/">Internet Archive <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
@@ -477,7 +481,7 @@ const projects = [
                 title: "Volunpeer - Digital Volunteer for the Smithsonian",
 
                 content: `<p>
-                I have reviewed 1 page for the Smithsonian Volunpeer Program.<br>
+                I have reviewed 2 pages for the Smithsonian Volunpeer Program.<br>
                 <br>
                 <a href="https://transcription.si.edu/" target="_blank">Smithsonian Transcriptions <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
                 </p>`
@@ -491,7 +495,7 @@ const projects = [
                 title: "Wikidata",
 
                 content: `<p>
-                    I have completed 453 edits on Wikidata across 72 unique records.
+                    I have completed 470 edits on Wikidata across 76 unique records.
                 </p>`
 
             },
@@ -504,7 +508,7 @@ const projects = [
                 title: "WikiSource",
 
                 content: `<p>
-                I have reviewed 18 pages for the 1933 North Dakota Session Laws project, 2 pages for the Tutira-Guthrie-Smith monthly project, and 1 page for the "A Dark Night's Work and Other Tales" monthly project.<br>
+                I have reviewed 18 pages for the 1933 North Dakota Session Laws project and 2 pages across 2 monthly projects.<br>
                 <br>
                 <a href="https://en.wikisource.org/wiki/Main_Page" target="_blank">WikiSource <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
                 <a href="https://en.wikisource.org/wiki/Special:Contributions/Ezardwizard" target="_blank">My Contributions <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
@@ -518,7 +522,7 @@ const projects = [
                 title: "Wikipedia",
 
                 content: `<p>
-                    I have completed over 400 edits on Wikipedia and written 17 articles, garnering over 1,876,978 views on articles I've edited.
+                    I have completed over 470 edits on Wikipedia and written 18 new articles, garnering over 1,876,978 views on articles I've edited.
                 </p>
                 <div class="chart-block">
                     <h3 class="chart-title">
@@ -573,27 +577,30 @@ const projects = [
                 title: "Zooniverse",
 
                 content: `<p>
-                I have reviewed/classified 8 pages across 3 projects, including the E.W. Harper papers for the Colored Conventions Project at the University of Delaware 
-                and the USC Transcribes Together project at the University of South Carolina.<br>
+                I have reviewed/classified 8 pages across 3 projects, including:
+                <ul>
+                <li>The E.W. Harper papers for the Colored Conventions Project, at the University of Delaware</li>
+                <li>USC Transcribes Together project, at the University of South Carolina.</li>
+                <li>Snail Scribe Archive, at the Field Museum in Chicago, IL.</li></ul><br>
                 <br>
                 <a href="https://www.zooniverse.org/" target="_blank">Zooniverse <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </p>`
             },
 
-            {
-                number: 13,
+            // {
+            //     number: 13,
 
-                label: "Future - Transcription",
+            //     label: "Future - Transcription",
 
-                title: "Distributed Proofreaders",
+            //     title: "Distributed Proofreaders",
 
-                content: `<p>
-                I am planning to volunteer with Project Gutenberg in the future, with their Distributed Proofreaders program.<br>
-                <br>
-                <a href="https://www.pgdp.net/c/" target="_blank">Distributed Proofreaders <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
-                <a href="https://www.gutenberg.org/" target="_blank">Project Gutenberg <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                </p>`
-            },
+            //     content: `<p>
+            //     I am planning to volunteer with Project Gutenberg in the future, with their Distributed Proofreaders program.<br>
+            //     <br>
+            //     <a href="https://www.pgdp.net/c/" target="_blank">Distributed Proofreaders <i class="fa-solid fa-arrow-up-right-from-square"></i></a><br>
+            //     <a href="https://www.gutenberg.org/" target="_blank">Project Gutenberg <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            //     </p>`
+            // },
 
             // {
             //     number: 14,
@@ -2028,7 +2035,7 @@ const projects = [
     },
 
     {
-        id: "art camp",
+        id: "art",
         
         title: "Art Camp",
 
@@ -2061,9 +2068,9 @@ const projects = [
                 <p>
                     Educational topics covered included:<br>
                      <ol>
-                            <li><a href="/projects/media/ArtCamp/Shading-Values.pdf" target="_blank">Shading and Values</a></li>
-                            <li><a href="/projects/media/ArtCamp/Textures-Patterns.pdf" target="_blank">Textures and Patterns</a></li>
-                            <li><a href="/projects/media/ArtCamp/ColorTheory.pdf" target="_blank">Color Theory</a></li>
+                            <li><a href="/projects/media/experience/Shading-Values.pdf" target="_blank">Shading and Values</a></li>
+                            <li><a href="/projects/media/experience/Textures-Patterns.pdf" target="_blank">Textures and Patterns</a></li>
+                            <li><a href="/projects/media/experience/ColorTheory.pdf" target="_blank">Color Theory</a></li>
                             <li>Composition and Project Drafting</li>
                     </ol>
                 </p>
@@ -2924,7 +2931,7 @@ async function createObjectTypeChart(canvas) {
 
             datasets: [
                 {
-                    data: [148, 147, 69],
+                    data: [149, 150, 69],
 
                     backgroundColor: [
                         colors["Single and Multi Image"],
@@ -3049,14 +3056,14 @@ async function createUploadsMonthChart(canvas) {
         data: {
 
             labels:
-                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
 
             datasets: [
 
                 {
 
                     data:
-                        [1802, 1322, 1043, 2500, 1765, 342, 487, 2895, 1703, 1092, 1183, 230, 1424, 640],
+                        [1802, 1322, 1043, 2500, 1765, 342, 487, 2895, 1703, 1092, 1183, 230, 1424, 640, 251],
 
                     borderColor:
                         "#a3491f",
@@ -3291,14 +3298,14 @@ async function createVolunteerMonthChart(canvas) {
         data: {
 
             labels:
-                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
 
             datasets: [
 
                 {
 
                     data:
-                        [0, 0, 0, 0, 0, 0, 17, 127, 80, 132, 72, 60, 311, 130],
+                        [0, 0, 0, 0, 0, 0, 17, 127, 80, 132, 72, 60, 311, 130, 152],
 
                     borderColor:
                         "#a31f1f",
@@ -3505,10 +3512,10 @@ async function createWorkCompletedChart(canvas) {
     // ------------------------------------------
 
     const values = {
-        digitization: 5963,
-        metadata: 7180,
-        uploads: 18496,
-        fixes: 24356
+        digitization: 7312,
+        metadata: 7352,
+        uploads: 18782,
+        fixes: 24711
     };
 
     const total =
@@ -3842,7 +3849,7 @@ async function createVolunteerDistributionChart(canvas) {
 
                 {
                     data:
-                       [4, 2, 4, 135, 71, 65, 1, 453, 388, 24, 7],
+                       [4, 2, 4, 141, 143, 107, 2, 470, 398, 24, 7],
 
                     backgroundColor: [
                         colors["Citizen Archivist"],
@@ -4447,8 +4454,8 @@ async function createOpenLibraryEditsChart(canvas) {
     // ------------------------------------------
 
     const values = {
-        authors: 1,
-        books: 12,
+        authors: 9,
+        books: 28,
         translations: 35,
         suggestedDelete: 0,
         merges: 0
@@ -4738,11 +4745,11 @@ async function createWikiEditsChart(canvas) {
     const labels = ["New Articles", "Copyedits", "Links", "Sources", "Categories"];
 
     const values = {
-        newArticles: 17,
-        copyedit: 186,
-        links: 156,
-        src: 100,
-        categories: 72,
+        newArticles: 18,
+        copyedit: 191,
+        links: 161,
+        src: 103,
+        categories: 73,
     };
 
     const total =
@@ -5007,7 +5014,7 @@ async function createWikiDistributionChart(canvas) {
 
                 {
                     data:
-                       [17, 186, 156, 100, 72],
+                       [18, 191, 161, 103, 73],
 
                     backgroundColor: [
                         colors["New Articles"],
@@ -5171,7 +5178,7 @@ async function createLOCDistributionChart(canvas) {
 
                 {
                     data:
-                       [22, 75],
+                       [23, 78],
 
                     backgroundColor: [
                         colors["Reviews"],
