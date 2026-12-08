@@ -1093,7 +1093,7 @@ const projects = [
                 <p>Wingard, E.M. (2023, April). The Impact of Biases in Facial Recognition Artificial Neural Networks: Towards a More Ethical AI Past, Present, and Future. <a href="/assets/media/experience/QUEST-WebsiteCopy.pdf" target="_blank">Presentation <i class="fa-solid fa-file-powerpoint"></i></a>
                 </p><br>
                 <p>
-                Wingard, E.M. (2023, May). The Impact of Biases in Facial Recognition Artificial Neural Networks. <a href="https://www.illuminatenrhc.com/post/the-impact-of-biases-in-facial-recognition-artificial-neural-networks-by-ezra-wingard" target="_blank">Illuminate NRHC, 5, 25-32.</a>
+                Wingard, E.M. (2023, May). The Impact of Biases in Facial Recognition Artificial Neural Networks. <a href="hhttps://www.illuminatenrhc.com/_files/ugd/fb3ae6_517120ac2a614c129c1ce45ee171341a.pdf#page=25" target="_blank">Illuminate NRHC, 5, 25-32.</a>
                 | <a href="/assets/media/experience/HonorsThesis_Publication_Website.pdf" target="_blank"> PDF <i class="fa-solid fa-file-lines" alt="document icon"></i></a> | <a href="/assets/media/experience/HonorsThesis-Poster-Graph.pdf" target="_blank">Poster <i class="fa-solid fa-file-image"></i></a> | <a href="https://github.com/ewingard/HonorsThesis" target="_blank">Code <i class="fa-solid fa-laptop-code"></i></a>
                 </p><br>
                 <p>Wingard, E.M. (2023, April). French Polynesia: Flora and Fauna. Presented at Quest Week, Oswego, NY. <a href="/assets/media/experience/French-Polynesia.pdf" target="_blank">Presentation <i class="fa-solid fa-file-powerpoint"></i></a>
