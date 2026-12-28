@@ -2931,7 +2931,7 @@ async function createObjectTypeChart(canvas) {
 
             datasets: [
                 {
-                    data: [149, 150, 69],
+                    data: [149, 151, 69],
 
                     backgroundColor: [
                         colors["Single and Multi Image"],
@@ -3056,14 +3056,14 @@ async function createUploadsMonthChart(canvas) {
         data: {
 
             labels:
-                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
 
             datasets: [
 
                 {
 
                     data:
-                        [1802, 1322, 1043, 2500, 1765, 342, 487, 2895, 1703, 1092, 1183, 230, 1424, 640, 251],
+                        [1802, 1322, 1043, 2500, 1765, 342, 487, 2895, 1703, 1092, 1183, 230, 1424, 640, 251, 862],
 
                     borderColor:
                         "#a3491f",
@@ -3298,14 +3298,14 @@ async function createVolunteerMonthChart(canvas) {
         data: {
 
             labels:
-                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
 
             datasets: [
 
                 {
 
                     data:
-                        [0, 0, 0, 0, 0, 0, 17, 127, 80, 132, 72, 60, 311, 130, 152],
+                        [0, 0, 0, 0, 0, 0, 17, 127, 80, 132, 72, 60, 311, 130, 152, 126],
 
                     borderColor:
                         "#a31f1f",
@@ -3512,10 +3512,10 @@ async function createWorkCompletedChart(canvas) {
     // ------------------------------------------
 
     const values = {
-        digitization: 7312,
-        metadata: 7352,
-        uploads: 18782,
-        fixes: 24711
+        digitization: 7792,
+        metadata: 7971,
+        uploads: 19609,
+        fixes: 25490
     };
 
     const total =
@@ -3849,7 +3849,7 @@ async function createVolunteerDistributionChart(canvas) {
 
                 {
                     data:
-                       [4, 2, 4, 141, 143, 107, 2, 470, 398, 24, 7],
+                       [4, 2, 4, 141, 213, 121, 2, 487, 414, 24, 7],
 
                     backgroundColor: [
                         colors["Citizen Archivist"],
@@ -4035,7 +4035,7 @@ async function createSnacDistributionChart(canvas) {
 
                 {
                     data:
-                       [25, 25, 10, 0, 7],
+                       [26, 26, 10, 0, 7],
 
                     backgroundColor: [
                         colors["Personal"],
@@ -4168,8 +4168,8 @@ async function createSnacEditsChart(canvas) {
     // ------------------------------------------
 
     const values = {
-        personal: 25,
-        corporate: 25,
+        personal: 26,
+        corporate: 26,
         resources: 10,
         families: 0,
         merges: 7
@@ -4454,8 +4454,8 @@ async function createOpenLibraryEditsChart(canvas) {
     // ------------------------------------------
 
     const values = {
-        authors: 9,
-        books: 28,
+        authors: 11,
+        books: 41,
         translations: 35,
         suggestedDelete: 0,
         merges: 0
@@ -4745,11 +4745,11 @@ async function createWikiEditsChart(canvas) {
     const labels = ["New Articles", "Copyedits", "Links", "Sources", "Categories"];
 
     const values = {
-        newArticles: 18,
-        copyedit: 191,
-        links: 161,
-        src: 103,
-        categories: 73,
+        newArticles: 19,
+        copyedit: 194,
+        links: 165,
+        src: 108,
+        categories: 74,
     };
 
     const total =
@@ -5014,7 +5014,7 @@ async function createWikiDistributionChart(canvas) {
 
                 {
                     data:
-                       [18, 191, 161, 103, 73],
+                       [19, 194, 165, 108, 74],
 
                     backgroundColor: [
                         colors["New Articles"],
@@ -5178,7 +5178,7 @@ async function createLOCDistributionChart(canvas) {
 
                 {
                     data:
-                       [23, 78],
+                       [24, 85],
 
                     backgroundColor: [
                         colors["Reviews"],
